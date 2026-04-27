@@ -1,0 +1,205 @@
+Analyzing SAD Project...                                        
+
+   info • Don't invoke 'print' in production code • lib/hardware/arduino_service.dart:12:5 • avoid_print
+   info • Parameter 'key' could be a super parameter • lib/main.dart:20:9 • use_super_parameters
+   info • Dangling library doc comment • lib/models/tank_model.dart:1:1 • dangling_library_doc_comments
+  error • Target of URI doesn't exist: '../providers/tank_provider.dart' • lib/presentation/views/admin_view.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/alert_provider.dart' • lib/presentation/views/admin_view.dart:4:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/theme_provider.dart' • lib/presentation/views/admin_view.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/admin_view.dart:6:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../components/wing_card.dart' • lib/presentation/views/admin_view.dart:7:8 • uri_does_not_exist
+   info • Constructors for public widgets should have a named 'key' parameter • lib/presentation/views/admin_view.dart:11:7 • use_key_in_widget_constructors
+  error • The name 'ThemeProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/admin_view.dart:14:35 • non_type_as_type_argument
+  error • Undefined name 'AppColors' • lib/presentation/views/admin_view.dart:16:30 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/admin_view.dart:16:57 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/admin_view.dart:22:26 • undefined_identifier
+  error • The name 'AlertProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/admin_view.dart:25:20 • non_type_as_type_argument
+  error • The property 'pendingAlerts' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/admin_view.dart:27:46 • unchecked_use_of_nullable_value
+  error • Invalid constant value • lib/presentation/views/admin_view.dart:43:64 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/admin_view.dart:43:64 • undefined_identifier
+  error • The name 'TankProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/admin_view.dart:59:22 • non_type_as_type_argument
+  error • The property 'societies' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/admin_view.dart:61:24 • unchecked_use_of_nullable_value
+  error • The property 'societies' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/admin_view.dart:63:36 • unchecked_use_of_nullable_value
+  error • The method 'WingCard' isn't defined for the type 'AdminView' • lib/presentation/views/admin_view.dart:69:22 • undefined_method
+  error • Target of URI doesn't exist: '../providers/alert_provider.dart' • lib/presentation/views/alerts_view.dart:4:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/theme_provider.dart' • lib/presentation/views/alerts_view.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/alerts_view.dart:6:8 • uri_does_not_exist
+   info • Constructors for public widgets should have a named 'key' parameter • lib/presentation/views/alerts_view.dart:8:7 • use_key_in_widget_constructors
+  error • The name 'ThemeProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/alerts_view.dart:11:35 • non_type_as_type_argument
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:13:30 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:13:57 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:19:26 • undefined_identifier
+  error • The name 'AlertProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/alerts_view.dart:22:22 • non_type_as_type_argument
+  error • The property 'pendingAlerts' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/alerts_view.dart:24:37 • unchecked_use_of_nullable_value
+  error • The property 'resolvedAlerts' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/alerts_view.dart:25:38 • unchecked_use_of_nullable_value
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:32:31 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:34:35 • undefined_identifier
+  error • Undefined class 'AlertProvider' • lib/presentation/views/alerts_view.dart:56:74 • undefined_class
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:58:101 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:68:51 • undefined_identifier
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/views/alerts_view.dart:93:45 • deprecated_member_use
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:116:42 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/alerts_view.dart:137:27 • undefined_identifier
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/analytics_view.dart:7:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/tank_provider.dart' • lib/presentation/views/analytics_view.dart:8:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/theme_provider.dart' • lib/presentation/views/analytics_view.dart:9:8 • uri_does_not_exist
+   info • Constructors for public widgets should have a named 'key' parameter • lib/presentation/views/analytics_view.dart:11:7 • use_key_in_widget_constructors
+  error • The name 'TankProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/analytics_view.dart:14:34 • non_type_as_type_argument
+  error • The name 'ThemeProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/analytics_view.dart:15:35 • non_type_as_type_argument
+  error • Undefined name 'AppColors' • lib/presentation/views/analytics_view.dart:18:30 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/analytics_view.dart:18:57 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/analytics_view.dart:19:47 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/analytics_view.dart:26:26 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/analytics_view.dart:86:70 • undefined_identifier
+  error • Undefined class 'TankProvider' • lib/presentation/views/analytics_view.dart:98:51 • undefined_class
+  error • Target of URI doesn't exist: '../providers/auth_provider.dart' • lib/presentation/views/login_view.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/theme_provider.dart' • lib/presentation/views/login_view.dart:4:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/login_view.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../components/custom_button.dart' • lib/presentation/views/login_view.dart:6:8 • uri_does_not_exist
+   info • Constructors for public widgets should have a named 'key' parameter • lib/presentation/views/login_view.dart:11:7 • use_key_in_widget_constructors
+   info • Invalid use of a private type in a public API • lib/presentation/views/login_view.dart:13:3 • library_private_types_in_public_api
+  error • The name 'AuthProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/login_view.dart:25:36 • non_type_as_type_argument
+  error • Invalid constant value • lib/presentation/views/login_view.dart:41:131 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/login_view.dart:41:131 • undefined_identifier
+  error • The name 'ThemeProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/login_view.dart:48:35 • non_type_as_type_argument
+  error • Undefined name 'AppColors' • lib/presentation/views/login_view.dart:50:30 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/login_view.dart:50:57 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/login_view.dart:51:47 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/login_view.dart:64:59 • undefined_identifier
+  error • Invalid constant value • lib/presentation/views/login_view.dart:76:134 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/login_view.dart:76:134 • undefined_identifier
+  error • Invalid constant value • lib/presentation/views/login_view.dart:90:134 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/login_view.dart:90:134 • undefined_identifier
+  error • The method 'CustomButton' isn't defined for the type '_LoginViewState' • lib/presentation/views/login_view.dart:95:68 • undefined_method
+  error • Target of URI doesn't exist: '../providers/alert_provider.dart' • lib/presentation/views/raise_alert_view.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/theme_provider.dart' • lib/presentation/views/raise_alert_view.dart:6:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/raise_alert_view.dart:7:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../components/custom_button.dart' • lib/presentation/views/raise_alert_view.dart:8:8 • uri_does_not_exist
+   info • Parameter 'key' could be a super parameter • lib/presentation/views/raise_alert_view.dart:13:9 • use_super_parameters
+   info • Invalid use of a private type in a public API • lib/presentation/views/raise_alert_view.dart:16:3 • library_private_types_in_public_api
+  error • The name 'AlertProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/raise_alert_view.dart:42:19 • non_type_as_type_argument
+  error • Invalid constant value • lib/presentation/views/raise_alert_view.dart:43:130 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/raise_alert_view.dart:43:130 • undefined_identifier
+  error • The name 'ThemeProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/raise_alert_view.dart:50:35 • non_type_as_type_argument
+  error • Undefined name 'AppColors' • lib/presentation/views/raise_alert_view.dart:52:30 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/raise_alert_view.dart:52:57 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/raise_alert_view.dart:53:47 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/raise_alert_view.dart:57:73 • undefined_identifier
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/presentation/views/raise_alert_view.dart:68:17 • deprecated_member_use
+  error • Invalid constant value • lib/presentation/views/raise_alert_view.dart:74:130 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/raise_alert_view.dart:74:130 • undefined_identifier
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/presentation/views/raise_alert_view.dart:82:17 • deprecated_member_use
+  error • Invalid constant value • lib/presentation/views/raise_alert_view.dart:88:130 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/raise_alert_view.dart:88:130 • undefined_identifier
+  error • Invalid constant value • lib/presentation/views/raise_alert_view.dart:104:130 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/raise_alert_view.dart:104:130 • undefined_identifier
+  error • The method 'CustomButton' isn't defined for the type '_RaiseAlertViewState' • lib/presentation/views/raise_alert_view.dart:109:15 • undefined_method
+  error • Target of URI doesn't exist: '../providers/auth_provider.dart' • lib/presentation/views/settings_view.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/theme_provider.dart' • lib/presentation/views/settings_view.dart:4:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/settings_view.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../components/custom_button.dart' • lib/presentation/views/settings_view.dart:6:8 • uri_does_not_exist
+   info • Parameter 'key' could be a super parameter • lib/presentation/views/settings_view.dart:12:9 • use_super_parameters
+  error • The name 'ThemeProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/settings_view.dart:16:35 • non_type_as_type_argument
+  error • Undefined name 'AppColors' • lib/presentation/views/settings_view.dart:18:30 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/settings_view.dart:18:57 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/settings_view.dart:20:47 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/settings_view.dart:22:25 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/settings_view.dart:23:40 • undefined_identifier
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/views/settings_view.dart:42:59 • deprecated_member_use
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/presentation/views/settings_view.dart:50:21 • deprecated_member_use
+  error • Undefined name 'AppColors' • lib/presentation/views/settings_view.dart:50:34 • undefined_identifier
+  error • The method 'CustomButton' isn't defined for the type 'SettingsView' • lib/presentation/views/settings_view.dart:59:13 • undefined_method
+  error • The name 'AuthProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/settings_view.dart:63:46 • non_type_as_type_argument
+  error • Target of URI doesn't exist: '../providers/auth_provider.dart' • lib/presentation/views/splash_view.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/splash_view.dart:4:8 • uri_does_not_exist
+   info • Constructors for public widgets should have a named 'key' parameter • lib/presentation/views/splash_view.dart:10:7 • use_key_in_widget_constructors
+   info • Invalid use of a private type in a public API • lib/presentation/views/splash_view.dart:12:3 • library_private_types_in_public_api
+  error • The name 'AuthProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/splash_view.dart:28:34 • non_type_as_type_argument
+   info • Don't use 'BuildContext's across async gaps • lib/presentation/views/splash_view.dart:37:23 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/presentation/views/splash_view.dart:39:23 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/presentation/views/splash_view.dart:41:23 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/presentation/views/splash_view.dart:44:20 • use_build_context_synchronously
+  error • Undefined name 'AppColors' • lib/presentation/views/splash_view.dart:51:24 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/splash_view.dart:56:53 • undefined_identifier
+  error • Undefined name 'AppConstants' • lib/presentation/views/splash_view.dart:58:18 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/splash_view.dart:58:107 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/splash_view.dart:60:46 • undefined_identifier
+  error • Target of URI doesn't exist: '../providers/tank_provider.dart' • lib/presentation/views/super_admin_view.dart:3:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/theme_provider.dart' • lib/presentation/views/super_admin_view.dart:4:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/super_admin_view.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../components/wing_card.dart' • lib/presentation/views/super_admin_view.dart:6:8 • uri_does_not_exist
+   info • Constructors for public widgets should have a named 'key' parameter • lib/presentation/views/super_admin_view.dart:10:7 • use_key_in_widget_constructors
+  error • The name 'ThemeProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/super_admin_view.dart:13:35 • non_type_as_type_argument
+  error • Undefined name 'AppColors' • lib/presentation/views/super_admin_view.dart:16:30 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/super_admin_view.dart:16:57 • undefined_identifier
+  error • The name 'TankProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/super_admin_view.dart:39:22 • non_type_as_type_argument
+  error • The property 'societies' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/super_admin_view.dart:41:24 • unchecked_use_of_nullable_value
+  error • The property 'societies' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/super_admin_view.dart:47:33 • unchecked_use_of_nullable_value
+  error • The property 'societies' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/super_admin_view.dart:49:40 • unchecked_use_of_nullable_value
+  error • Undefined name 'AppColors' • lib/presentation/views/super_admin_view.dart:55:140 • undefined_identifier
+  error • The method 'WingCard' isn't defined for the type 'SuperAdminView' • lib/presentation/views/super_admin_view.dart:57:49 • undefined_method
+  error • Target of URI doesn't exist: '../providers/tank_provider.dart' • lib/presentation/views/user_view.dart:5:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../providers/theme_provider.dart' • lib/presentation/views/user_view.dart:6:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../../core/constants.dart' • lib/presentation/views/user_view.dart:7:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../components/wing_card.dart' • lib/presentation/views/user_view.dart:8:8 • uri_does_not_exist
+  error • Target of URI doesn't exist: '../components/custom_button.dart' • lib/presentation/views/user_view.dart:9:8 • uri_does_not_exist
+   info • Parameter 'key' could be a super parameter • lib/presentation/views/user_view.dart:16:9 • use_super_parameters
+  error • The name 'ThemeProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/user_view.dart:25:35 • non_type_as_type_argument
+  error • Undefined name 'AppColors' • lib/presentation/views/user_view.dart:27:30 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/user_view.dart:27:57 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/user_view.dart:28:47 • undefined_identifier
+  error • Undefined name 'AppColors' • lib/presentation/views/user_view.dart:34:26 • undefined_identifier
+  error • The name 'TankProvider' isn't a type, so it can't be used as a type argument • lib/presentation/views/user_view.dart:45:22 • non_type_as_type_argument
+  error • The property 'societies' can't be unconditionally accessed because the receiver can be 'null' • lib/presentation/views/user_view.dart:47:24 • unchecked_use_of_nullable_value
+  error • The method 'getWingByName' can't be unconditionally invoked because the receiver can be 'null' • lib/presentation/views/user_view.dart:48:35 • unchecked_use_of_nullable_value
+  error • The method 'WingCard' isn't defined for the type 'UserView' • lib/presentation/views/user_view.dart:58:17 • undefined_method
+  error • The method 'CustomButton' isn't defined for the type 'UserView' • lib/presentation/views/user_view.dart:60:17 • undefined_method
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/presentation/views/user_view.dart:88:41 • deprecated_member_use
+  error • Undefined name 'AppColors' • lib/presentation/views/user_view.dart:97:118 • undefined_identifier
+  error • Invalid constant value • lib/presentation/views/user_view.dart:102:59 • invalid_constant
+  error • Undefined name 'AppColors' • lib/presentation/views/user_view.dart:102:59 • undefined_identifier
+   info • Dangling library doc comment • lib/providers/app_state_provider.dart:1:1 • dangling_library_doc_comments
+warning • Unused import: 'dart:async' • lib/providers/wing_provider.dart:1:8 • unused_import
+   info • Parameter 'key' could be a super parameter • lib/screens/admin_alerts_screen.dart:8:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/admin_dashboard.dart:13:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/analytics_screen.dart:14:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_screen.dart:166:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_screen.dart:168:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_screen.dart:383:74 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_screen.dart:412:22 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_screen.dart:414:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_screen.dart:470:51 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/analytics_screen.dart:470:90 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/hardware_dashboard.dart:8:9 • use_super_parameters
+   info • Unnecessary use of 'toList' in a spread • lib/screens/hardware_dashboard.dart:93:22 • unnecessary_to_list_in_spreads
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/hardware_dashboard.dart:126:51 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/login_screen.dart:10:9 • use_super_parameters
+   info • Invalid use of a private type in a public API • lib/screens/login_screen.dart:13:3 • library_private_types_in_public_api
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/login_screen.dart:80:44 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/raise_alert_screen.dart:11:9 • use_super_parameters
+   info • Invalid use of a private type in a public API • lib/screens/raise_alert_screen.dart:14:3 • library_private_types_in_public_api
+   info • Parameter 'key' could be a super parameter • lib/screens/settings_screen.dart:9:9 • use_super_parameters
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/screens/settings_screen.dart:30:17 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/splash_screen.dart:10:9 • use_super_parameters
+   info • Invalid use of a private type in a public API • lib/screens/splash_screen.dart:13:3 • library_private_types_in_public_api
+   info • Parameter 'key' could be a super parameter • lib/screens/user_dashboard.dart:13:9 • use_super_parameters
+warning • Unused import: 'dart:convert' • lib/services/api_service.dart:1:8 • unused_import
+   info • Parameter 'key' could be a super parameter • lib/widgets/alert_card.dart:11:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/alert_card.dart:36:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/alert_card.dart:37:49 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/widgets/contact_card.dart:9:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/contact_card.dart:36:33 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/widgets/custom_button.dart:10:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/widgets/water_level_indicator.dart:7:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/water_level_indicator.dart:22:28 • deprecated_member_use
+   info • Dangling library doc comment • lib/widgets/water_wave_widget.dart:1:1 • dangling_library_doc_comments
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/water_wave_widget.dart:118:57 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/water_wave_widget.dart:123:59 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/water_wave_widget.dart:163:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/water_wave_widget.dart:176:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/water_wave_widget.dart:231:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/water_wave_widget.dart:252:30 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/widgets/wing_card.dart:13:9 • use_super_parameters
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre • lib/widgets/wing_card.dart:174:21 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/wing_card.dart:192:22 • deprecated_member_use
+
